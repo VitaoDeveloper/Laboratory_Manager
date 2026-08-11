@@ -3,6 +3,7 @@
 #include <QString>
 #include <QStringList>
 #include <QJsonObject>
+#include <QJsonArray>
 
 // Fixed operational status of a machine. Kept small and unambiguous;
 // free-form context goes in `notes`/`tags` instead of growing this enum.
